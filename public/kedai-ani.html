@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kedai Nasi Lemak Kak Ani</title>
+<style>*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}body{background:#fff7ed;padding:15px}
+h1{text-align:center;color:#ea580c}.card{background:white;border:1px solid #fed7aa;border-radius:15px;padding:15px;margin:12px 0;box-shadow:0 2px 10px #0001}
+img{width:100%;border-radius:12px}button{width:100%;padding:14px;background:#ea580c;color:white;border:none;border-radius:12px;font-weight:900;margin-top:10px}
+input{width:100%;padding:12px;margin:6px 0;border-radius:10px;border:1px solid #ddd}</style></head><body>
+<h1>🍛 Kedai Kak Ani</h1><p style="text-align:center">Nasi Lemak Sedap - Sungai Bakap</p>
+<div class="card"><b>Nasi Lemak Biasa - RM 3</b><p>Nasi lemak + telur + sambal pedas</p><button onclick="order('Nasi Lemak Biasa RM3')">ORDER</button></div>
+<div class="card"><b>Nasi Lemak Ayam Goreng - RM 7</b><p>Nasi lemak + ayam goreng rangup</p><button onclick="order('Nasi Lemak Ayam RM7')">ORDER</button></div>
+<div class="card"><b>Nasi Lemak Seafood - RM 10</b><p>Nasi lemak + udang + sotong</p><button onclick="order('Nasi Lemak Seafood RM10')">ORDER</button></div>
+<input id="nama" placeholder="Nama kamu"><input id="alamat" placeholder="Alamat hantar">
+<p id="hasil" style="text-align:center;font-weight:800;color:green;margin-top:10px"></p>
+<script>function order(m){let n=document.getElementById('nama').value;document.getElementById('hasil').innerHTML='✅ '+m+' Diterima! Kak Ani sedang masak untuk '+n;}</script>
+</body></html>
